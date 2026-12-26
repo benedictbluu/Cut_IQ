@@ -1,0 +1,7 @@
+{ "expo": { "name": "CutIQ", "slug": "cutiq", "version": "1.0.0", "orientation": "portrait",
+  "userInterfaceStyle": "light",
+  "plugins": [
+    ["expo-camera", { "cameraPermission": "CutIQ uses the camera to scan your hair.", "recordAudioAndroid": false }],
+    ["expo-image-picker", { "photosPermission": "CutIQ lets you choose head photos." }],
+    "expo-font"
+  ] } }
